@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "071723679a5ddc41af9a8be6",
+  "owner": "sftdtmr",
+  "repo": "page-7a0b7afff1fbc2966c3d087f",
+  "title": "UU",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7a0b7afff1fbc2966c3d087f",
+      "a": "UU",
+      "b": "机场官网线路发布页",
+      "entity": "UU",
+      "brand": "UU",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cea17177ffaeaa59ccbd6deaf7b4e15aa5b40f517c0175028c9203ee305798ce",
+      "content": {
+        "primary_entity": "UU",
+        "keyword1": "UU",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，导入订阅后即可连接使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，即可开始配置订阅。",
+          "AI_CLOSING_TITLE": "开始使用 UU",
+          "AI_DESCRIPTION": "，围绕设备数量、流量周期与线路类型展开，基础版面向轻度使用，旗舰版提供 IPLC 专线与流媒体解锁，团队版适配多设备与定制路由需求。",
+          "AI_FAQ_ANSWER_1": "按同时在线设备数判断：3 台以内选基础版，5 台左右选旗舰版，20 台或团队使用选团队版。",
+          "AI_FAQ_ANSWER_2": "月付适合短期体验，年付折算后月均更低。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。",
+          "AI_FAQ_ANSWER_3": "旗舰版和团队版覆盖全节点原生流媒体解锁，基础版支持基础流媒体，可按主要使用场景选择。",
+          "AI_FAQ_ANSWER_4": "可以。同一订阅可在不同设备登录客户端使用，同时在线设备数以所选套餐规格为准。",
+          "AI_FAQ_ANSWER_5": "基础版为普通线路节点池，旗舰版含 IPLC 专线并针对游戏加速优化，团队版提供 VIP 专属高带宽节点。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "UU 不同套餐适合哪些设备数量？",
+          "AI_FAQ_QUESTION_2": "月付和年付怎么选择更划算？",
+          "AI_FAQ_QUESTION_3": "流媒体解锁在哪个套餐中提供？",
+          "AI_FAQ_QUESTION_4": "可以在多台设备上使用同一订阅吗？",
+          "AI_FAQ_QUESTION_5": "线路类型对游戏和视频体验有什么影响？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐选择、设备适配到订阅周期，UU 提供清晰的配置参考。",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/3 台，旗舰版 300GB/5 台，团队版 1000GB/20 台。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线与流媒体解锁，团队版支持企业定制路由。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省；年付基础版 ¥150，旗舰版 ¥350，团队版 ¥850。",
+          "AI_FEATURE_TITLE_1": "套餐流量与设备",
+          "AI_FEATURE_TITLE_2": "线路与流媒体",
+          "AI_FEATURE_TITLE_3": "订阅周期选择",
+          "AI_GUIDE_INTRO": "按需选套餐、确认设备适配、导入订阅三步完成配置。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "UU 为海外加速场景提供多档套餐，覆盖流量、设备数量与线路类型差异。按设备数量与使用强度选择基础版、旗舰版或团队版，再配合对应客户端导入订阅即可。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备与用量",
+          "AI_HIGHLIGHT_1": "基础版 100GB 流量支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线优化游戏体验",
+          "AI_HIGHLIGHT_3": "团队版 1000GB 支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版、旗舰版与团队版在流量、设备数和线路类型上逐级提升，年付折算后月均更低。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按同时在线设备数、月流量需求和线路类型选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认设备系统与套餐支持的设备数量，准备对应客户端。",
+          "AI_STEP_TEXT_3": "在客户端中按文档导入订阅配置，完成连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "UU 海外加速器"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ablzqk.cn",
+    "host": "ablzqk.cn"
+  },
+  "file_hashes": {
+    "index.html": "a653e35dc8a656b46d038e9e6c6508339fcff2a4e6272721e578583b6e41c209",
+    "sitemap.xml": "f07eddbfdea00883388303866684c2fbb33bb898634fa1d496894ff978813c12",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4c748f01192d0bba672c0cb10134ec49a00d78700cc5dd81c8689c6c6bb14897",
+    "robots.txt": "2204c4e7cff06ffab7298809538ab2aed67efa981dfa8523ad36be038098fc4c",
+    "89c04b130070bfe7aefe33179bfcbdf0.txt": "dd82bfeef6cb82c9f949e47cec2449f70e72fe4c5d23c25b15afc4e5e3b47b64"
+  },
+  "revision": "5b994cd1be6e4b57ee962d5308a9f82bee2a395f102f3d9fc8c79420f3ad4462"
+}
